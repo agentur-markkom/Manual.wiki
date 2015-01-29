@@ -6,3 +6,4 @@
   * EXT:t2pagecustom 
   * EXT:t2content
   * EXT:t2contentcustom 
+  * [Fileadmin](https://github.com/agenturmarkkom/Manual/wiki/Fileadmin)
