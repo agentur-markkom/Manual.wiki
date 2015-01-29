@@ -5,7 +5,7 @@
 
 ## TYPO3 6.2
 
-Aktuell (<code>150123</code>) setzen wir die TYPO3 CMS Version <code>6.2.x</code> ein. Das <code>MARKKOM CMS Manual</code> dokumentiert die Struktur eines TYPO3 Projekts.
+Zum Einsatz kommt (<code>Stand 01/15</code>) TYPO3 CMS in der Version <code>6.2.x</code>. Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Projekts und den von MARKKOM entwickelten CMS-Baukasten.
 
 ### Basis Extensions
 
