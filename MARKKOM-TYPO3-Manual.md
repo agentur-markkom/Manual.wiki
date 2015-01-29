@@ -24,15 +24,15 @@ Fünf von uns entwickelte Extensions bilden den Rahmen für unseren `sogenannten
 
 ### Projekt Struktur
 
-Betrachten wir zunächst die Ordner-Struktur eines Projekts.
+Betrachten wir zunächst die grundlegende Ordner-Struktur eines Projekts.
 
     // generated with tree .
     /
-    └── migrations
     └── typo3_src
+    └── migrations
     └── prototype
-    └── development
     └── production
+    └── development
         ├── typo3_src -> ../typo3_src/TYPO3.CMS-6-2-x
         ├── typo3 -> typo3_src/typo3
         ├── index.php -> typo3/index.php [*]
