@@ -41,10 +41,10 @@ Aktuell <code>150123</code> setzen wir die TYPO3 CMS Version <code>6.2.x</code> 
 
 #### Legende
 
-    [*] index.php
-        Basis index.php
-            Symlinks auf Dateien sind Bei Domainfactory leider nicht möglich. 
-            Daher inkludieren wir die index.php via "<?php require_once('typo3_src/index.php') ?>"
+* [*] index.php
+Basis index.php
+Symlinks auf Dateien sind Bei Domainfactory leider nicht möglich. 
+Daher inkludieren wir die index.php via "<?php require_once('typo3_src/index.php') ?>"
         
     [1] EXT:t2config
         Basiskonfiguration für TYPO3
