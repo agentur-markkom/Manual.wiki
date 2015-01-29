@@ -1,11 +1,13 @@
 # MARKKOM CMS Manual
-<code>
-    v.0.0.15.01.23
-</code>
+`@author` :: `gk <gk@markkom.de>`, `ah <ah@markkom.de>`, `hd <hd@markkom.de>`, `tb <tb@markkom.de>`, `hk <hk@markkom.de>`
 
 ## TYPO3 6.2
 
-Zum Einsatz kommt (<code>Stand 01/15</code>) TYPO3 CMS in der Version <code>6.2.x</code>. Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Projekts und den von MARKKOM entwickelten CMS-Baukasten.
+Zum Einsatz kommt `[Stand 1501]` TYPO3 CMS in der Version <code>6.2.x</code>. 
+
+Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Projekts und den von MARKKOM entwickelten CMS-Baukasten. Ziel ist eine Vereinheitlichung aller (zukünftigen) Projekte und eine damit einhergehende bessere Wartbarkeit der von MARKKOM umgesetzten Projekte insgesamt.
+
+Die vorgegebene Struktur soll als `Living Standard`verstanden werden, den wir gemeinsam leben und weiterentwickeln.
 
 ### Basis Extensions
 
@@ -34,6 +36,7 @@ Betrachten wir zunächst die Ordner-Struktur eines Projekts.
     └── production
         ├── typo3_src -> ../typo3_src/TYPO3.CMS-6-2-x
         ├── typo3 -> typo3_src/typo3
+        ├── index.php -> typo3/index.php [*]
         ├── fileadmin
         │   └── internal
         │       ├── markkom_extension_a
@@ -41,7 +44,6 @@ Betrachten wir zunächst die Ordner-Struktur eines Projekts.
         │   └── external
         │       ├── tx_news
         │       └── ...
-        ├── index.php -> typo3/index.php [*]
         └──  typo3conf
            ├── ext
            │   ├── builder
