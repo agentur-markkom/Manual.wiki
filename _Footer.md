@@ -1,3 +1,5 @@
+> by `gk <gk@markkom.de>`, `ah <ah@markkom.de>`, `hd <hd@markkom.de>`, `tb <tb@markkom.de>`, `hk <hk@markkom.de>`
+
 **MARKKOM GmbH**   
 Agentur für Kommunikation.  
 Neckartal 172  
