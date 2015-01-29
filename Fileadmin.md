@@ -1,4 +1,3 @@
-    ## Vorschlag A
     fileadmin
     └── user_upload
         └── en
@@ -11,7 +10,10 @@
         ├── de
         .   └── ...
 
-    ## Vorschlag B
+ > Vorschlag A
+
+    fileadmin
+    └── user_upload
         └── en
         │   └── home
         │   │   ├── header
@@ -23,3 +25,5 @@
         │   │   └── content
         ├── de
         .   └── ...
+
+>  Vorschlag B
