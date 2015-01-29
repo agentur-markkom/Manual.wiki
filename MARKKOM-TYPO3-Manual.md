@@ -29,6 +29,7 @@ Zunächst legen wir per `SSH` oder `FTP` einen Ordner `domain.typo3-6-2.de` im V
     └── webseiten
         └── hosted
             └── domain.typo3-6-2.de
+                └── prototype
 
 > `Ordnerstruktur`
 
@@ -43,7 +44,7 @@ Ein FTP-Account für das Projekt wird auf den Ordner `/webseiten/hosted/domain.t
      # Server
      ftp.markkom.de
 
-> FTP Account
+> `FTP Account`
 
 Unter `migrations` werden beispielsweise bei der Onlinestellung einer Seite, oder beim Anlegen eines Entwicklungsstands anfallende MySQL-Dumps der Datenbank(en) abgelegt.
 
