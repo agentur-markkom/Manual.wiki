@@ -1,4 +1,4 @@
-**MARKKOM GmbH ** 
+**MARKKOM GmbH**   
 Agentur für Kommunikation.  
 Neckartal 172  
 78628 Rottweil
