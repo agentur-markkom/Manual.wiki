@@ -1,7 +1,6 @@
-# MARKKOM CMS Manual
-`@author` :: `gk <gk@markkom.de>`, `ah <ah@markkom.de>`, `hd <hd@markkom.de>`, `tb <tb@markkom.de>`, `hk <hk@markkom.de>`
+`@author` >> `gk <gk@markkom.de>`, `ah <ah@markkom.de>`, `hd <hd@markkom.de>`, `tb <tb@markkom.de>`, `hk <hk@markkom.de>`
 
-## TYPO3 6.2
+## MARKKOM CMS Manual
 
 Zum Einsatz kommt `Stand 1501` TYPO3 CMS in der Version <code>6.2.x</code>. 
 
@@ -13,15 +12,15 @@ Die vorgegebene Struktur soll als `Living Standard`verstanden werden, den wir ge
 
 Fünf von uns entwickelte Extensions bilden den Rahmen für unseren `sogenannten CMS-Baukasten`. 
 
-`[1]  EXT:t2config`, 
+`[1]  EXT:t2config` 
 
-`[2]  EXT:t2page`, 
+`[2]  EXT:t2page` 
 
-`[2a] EXT:t2pagecustom`, 
+`[2a] EXT:t2pagecustom` 
 
-`[3]  EXT:t2content`,
+`[3]  EXT:t2content`
 
-`[3a] EXT:t2contentcustom`.
+`[3a] EXT:t2contentcustom`
 
 ### Projekt Struktur
 
