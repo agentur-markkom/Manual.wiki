@@ -3,15 +3,15 @@
 
 ## TYPO3 6.2
 
-Zum Einsatz kommt `[Stand 1501]` TYPO3 CMS in der Version <code>6.2.x</code>. 
+Zum Einsatz kommt `Stand 1501` TYPO3 CMS in der Version <code>6.2.x</code>. 
 
 Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Projekts und den von MARKKOM entwickelten CMS-Baukasten. Ziel ist eine Vereinheitlichung aller (zukünftigen) Projekte und eine damit einhergehende bessere Wartbarkeit der von MARKKOM umgesetzten Projekte insgesamt.
 
 Die vorgegebene Struktur soll als `Living Standard`verstanden werden, den wir gemeinsam leben und weiterentwickeln.
 
-### Basis Extensions
+### MARKKOM Extensions
 
-Wir setzen fünf von MARKKOM entwickelte Extensions (Baukasten) ein: 
+Fünf von uns entwickelte Extensions bilden den Rahmen für unseren `sogenannten CMS-Baukasten`. 
 
 `[1]  EXT:t2config`, 
 
