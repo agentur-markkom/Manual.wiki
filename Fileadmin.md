@@ -10,7 +10,8 @@
         ├── de
         .   └── ...
 
- > Vorschlag A
+ > `Vorschlag A`
+
 
     fileadmin
     └── user_upload
@@ -26,4 +27,4 @@
         ├── de
         .   └── ...
 
->  Vorschlag B
+>  `Vorschlag B`
