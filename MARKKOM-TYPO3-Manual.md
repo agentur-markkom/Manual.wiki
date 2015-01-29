@@ -11,17 +11,19 @@ Zum Einsatz kommt (<code>Stand 01/15</code>) TYPO3 CMS in der Version <code>6.2.
 
 Wir setzen fünf von MARKKOM entwickelte Extensions (Baukasten) ein: 
 
-`[1] EXT:t2config`, 
+`[1]  EXT:t2config`, 
 
-`[2] EXT:t2page`, 
+`[2]  EXT:t2page`, 
 
 `[2a] EXT:t2pagecustom`, 
 
-`[3] EXT:t2content`,
+`[3]  EXT:t2content`,
 
 `[3a] EXT:t2contentcustom`.
 
 ### Projekt Struktur
+
+Betrachten wir zunächst die Ordner-Struktur eines Projekts.
 
     // generated with tree .
     /
@@ -33,8 +35,11 @@ Wir setzen fünf von MARKKOM entwickelte Extensions (Baukasten) ein:
         ├── typo3_src -> ../typo3_src/TYPO3.CMS-6-2-x
         ├── typo3 -> typo3_src/typo3
         ├── fileadmin
-        │   └── admin
-        │       ├── ...
+        │   └── internal
+        │       ├── markkom_extension_a
+        │       └── ...
+        │   └── external
+        │       ├── tx_news
         │       └── ...
         ├── index.php -> typo3/index.php [*]
         └──  typo3conf
