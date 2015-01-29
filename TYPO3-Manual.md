@@ -1,5 +1,3 @@
-> `gk <gk@markkom.de>`, `ah <ah@markkom.de>`, `hd <hd@markkom.de>`, `tb <tb@markkom.de>`, `hk <hk@markkom.de>`
-
 ## MARKKOM CMS Manual
 
 Zum Einsatz kommt `Stand 1501` TYPO3 CMS in der jeweils aktuellen Version <code>6.2.x</code>. 
