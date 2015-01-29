@@ -1,4 +1,4 @@
-> [Vorwort](https://github.com/agenturmarkkom/Manual/wiki/TYPO3-Manual)
+> [Vorwort](https://github.com/agenturmarkkom/Manual/wiki)
 
 > [Erste Schritte](https://github.com/agenturmarkkom/Manual/wiki/Erste-Schritte)
 
