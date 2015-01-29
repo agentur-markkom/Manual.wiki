@@ -1,8 +1,25 @@
+    ## Vorschlag A
     fileadmin
     └── user_upload
         └── en
-            └── home
-                └── doc
-                └── img
-            └── sub
-            └── ...
+        │   └── home
+        │   │   ├── doc
+        │   │   └── img
+        │   └── sub
+        │   │   ├── doc
+        │   │   └── img
+        ├── de
+        .   └── ...
+
+    ## Vorschlag B
+        └── en
+        │   └── home
+        │   │   ├── header
+        │   │   ├── sidebar
+        │   │   └── content
+        │   └── sub
+        │   │   ├── header
+        │   │   ├── sidebar
+        │   │   └── content
+        ├── de
+        .   └── ...
