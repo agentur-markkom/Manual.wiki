@@ -29,11 +29,12 @@ Betrachten wir zunächst die grundlegende Ordner-Struktur eines Projekts.
     // generated with tree .
     /
     └── typo3_src
+    │   └── typo3_src-6.2.x
     └── migrations
     └── prototype
     └── production
     └── development
-        ├── typo3_src -> ../typo3_src/TYPO3.CMS-6-2-x
+        ├── typo3_src -> ../typo3_src/typo3_src-6.2.x
         ├── typo3 -> typo3_src/typo3
         ├── index.php -> typo3/index.php [*]
         ├── fileadmin
@@ -60,7 +61,7 @@ Betrachten wir zunächst die grundlegende Ordner-Struktur eines Projekts.
            └── AdditionalConfiguration.php
 
 
-***
+
 
 #### Legende
 
