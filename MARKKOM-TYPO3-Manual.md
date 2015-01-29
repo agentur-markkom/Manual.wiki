@@ -1,12 +1,25 @@
-`@author` >> `gk <gk@markkom.de>`, `ah <ah@markkom.de>`, `hd <hd@markkom.de>`, `tb <tb@markkom.de>`, `hk <hk@markkom.de>`
+> `gk <gk@markkom.de>`, `ah <ah@markkom.de>`, `hd <hd@markkom.de>`, `tb <tb@markkom.de>`, `hk <hk@markkom.de>`
 
 ## MARKKOM CMS Manual
 
 Zum Einsatz kommt `Stand 1501` TYPO3 CMS in der jeweils aktuellen Version <code>6.2.x</code>. 
 
-Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Projekts und den von MARKKOM entwickelten CMS-Baukasten. Ziel ist eine Vereinheitlichung aller (zukünftigen) Projekte und eine damit einhergehende bessere Wartbarkeit der von MARKKOM umgesetzten Projekte insgesamt.
+Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Projekts und den von MARKKOM entwickelten CMS-Baukasten. Die vorgegebene Struktur soll als `Living Standard`verstanden werden, den wir gemeinsam leben und weiterentwickeln.
 
-Die vorgegebene Struktur soll als `Living Standard`verstanden werden, den wir gemeinsam leben und weiterentwickeln.
+> Ziel ist eine Vereinheitlichung aller (zukünftigen) Projekte und eine damit einhergehende bessere Wartbarkeit der von MARKKOM umgesetzten Projekte insgesamt.
+
+### Schritt für Schritt zum fertigen Projekt
+
+Betrachten wir im folgenden die Schritte, die ein Projekt im Laufe seiner Entwicklung durchschreitet.
+
+#### Projektstruktur
+
+Zunächst legen wir per `SSH` oder `FTP` einen Ordner `domain.typo3-6-2.de` im Verzeichnis `~/webseiten/hosted` an. Dann
+
+
+Domain-Root-Verzeichnis `/` oben dargestellte Ordner angelegt.
+
+Unter `migrations` werden beispielsweise bei der Onlinestellung einer Seite, oder beim Anlegen eines Entwicklungsstands anfallende MySQL-Dumps der Datenbank(en) abgelegt.
 
 ### MARKKOM Extensions
 
@@ -26,7 +39,7 @@ Fünf von uns entwickelte Extensions bilden den Rahmen für unseren `sogenannten
 
 Betrachten wir zunächst die grundlegende Ordner-Struktur eines Projekts.
 
-    // generated with tree .
+    /* generated with tree . */
     /
     └── typo3_src
     │   └── typo3_src-6.2.x
@@ -34,6 +47,11 @@ Betrachten wir zunächst die grundlegende Ordner-Struktur eines Projekts.
     └── prototype
     └── production
     └── development
+
+
+
+Im Ordner `prototype`  wird der HTML-Prototyp eines Projekts angelegt. 
+
         ├── typo3_src -> ../typo3_src/typo3_src-6.2.x
         ├── typo3 -> typo3_src/typo3
         ├── index.php -> typo3/index.php [*]
