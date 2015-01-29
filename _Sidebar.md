@@ -1,7 +1,7 @@
 * [Vorwort](https://github.com/agenturmarkkom/Manual/wiki/Manual)  
 * [Erste Schritte](https://github.com/agenturmarkkom/Manual/wiki/Erste-Schritte)  
 * [Baukasten](https://github.com/agenturmarkkom/Manual/wiki/MARKKOM-CMS-Baukasten) 
-  * Aufbau 
+  * [Aufbau](https://github.com/agenturmarkkom/Manual/wiki/Aufbau) 
   * [EXT:t2config](https://github.com/agenturmarkkom/Manual/wiki/EXT:t2config) 
   * [EXT:t2page](https://github.com/agenturmarkkom/Manual/wiki/EXT:t2page) 
   * [EXT:t2pagecustom](https://github.com/agenturmarkkom/Manual/wiki/EXT:t2pagecustom) 
