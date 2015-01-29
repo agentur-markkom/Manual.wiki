@@ -12,12 +12,27 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
 
 Betrachten wir im folgenden die Schritte, die ein Projekt im Laufe seiner Entwicklung durchschreitet.
 
-#### Projektstruktur
+#### Vorbereitung
 
-Zunächst legen wir per `SSH` oder `FTP` einen Ordner `domain.typo3-6-2.de` im Verzeichnis `~/webseiten/hosted` an. Dann
+Zunächst legen wir per `SSH` oder `FTP` einen Ordner `domain.typo3-6-2.de` im Verzeichnis `~/webseiten/hosted` an. Dort legen wir für die kommende Entwicklung des HTML-Prototypen einen Ordner `prototype` an.
 
 
-Domain-Root-Verzeichnis `/` oben dargestellte Ordner angelegt.
+    ssh markkom.de
+    mkdir ~/webseiten/hosted/domain.typo3-6-2.de
+    mkdir ~/webseiten/hosted/domain.typo3-6-2.de/prototype
+
+> `Bash Befehle`
+
+    ~
+    └── webseiten
+        └── hosted
+            └── domain.typo3-6-2.de
+
+> `Ordnerstruktur`
+
+Im alten [DF-Backend](https://admin.df.eu/) oder im neuen [Reseller Professional](http://df.markkom.de/) legen wir eine Domain `prototype.domain.typo3-6-2.de` an. Der Document Root zeigt auf `~/webseiten/hosted/domain.typo3-6-2.de/prototype`. Ein FTP-Account für das Projekt wird auf den Ordner `/webseiten/hosted/domain.typo3-6-2.de` angelegt. Der Benutzer wird `58799-domain.typo3-6-2.de` genannt.
+
+
 
 Unter `migrations` werden beispielsweise bei der Onlinestellung einer Seite, oder beim Anlegen eines Entwicklungsstands anfallende MySQL-Dumps der Datenbank(en) abgelegt.
 
