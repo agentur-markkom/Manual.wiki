@@ -1,12 +1,18 @@
     fileadmin
     └── user_upload
         └── en
+        │   └── global
+        │   │   ├── document
+        │   │   ├── image
+        │   │   └── video
         │   └── home
-        │   │   ├── doc
-        │   │   └── img
+        │   │   ├── document
+        │   │   ├── image
+        │   │   └── video
         │   └── sub
-        │   │   ├── doc
-        │   │   └── img
+        │   │   ├── document
+        │   │   ├── image
+        │   │   └── video
         ├── de
         .   └── ...
 
