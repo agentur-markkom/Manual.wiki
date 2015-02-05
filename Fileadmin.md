@@ -15,13 +15,13 @@
             │   │   ├── image
             │   │   │   ├── header
             │   │   │   └── footer
-        │   │   └── video
-        │   └── sub
-        │   │   ├── document
-        │   │   ├── image
-        │   │   └── video
-        ├── de
-        .   └── ...
+            │   │   └── video
+            │   └── sub
+            │   │   ├── document
+            │   │   ├── image
+            │   │   └── video
+            ├── de
+            .   └── ...
 
  > `Vorschlag A`
 
