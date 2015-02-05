@@ -1,7 +1,9 @@
     fileadmin
     └── admin
-        └── templates
-            └── en
+    │   └── templates
+    │       └── en
+    │           ├── image
+    │           └── icons
     └── user_upload
         └── en
         │   └── global
