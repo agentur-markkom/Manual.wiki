@@ -14,6 +14,7 @@
             │   │   ├── document
             │   │   ├── image
             │   │   │   ├── header
+            │   │   │   ├── main
             │   │   │   └── footer
             │   │   └── video
             │   └── sub
