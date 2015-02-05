@@ -5,15 +5,16 @@
     │           ├── image
     │           └── icons
     └── user_upload
-        └── en
-        │   └── global
-        │   │   ├── image
-        │   │   └── icons
-        │   └── home
-        │   │   ├── document
-        │   │   ├── image
-        │   │   │   ├── header
-        │   │   │   └── footer
+        └── domain.tld
+            └── en
+            │   └── global
+            │   │   ├── image
+            │   │   └── icons
+            │   └── home
+            │   │   ├── document
+            │   │   ├── image
+            │   │   │   ├── header
+            │   │   │   └── footer
         │   │   └── video
         │   └── sub
         │   │   ├── document
