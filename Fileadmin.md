@@ -12,7 +12,8 @@
         │   └── home
         │   │   ├── document
         │   │   ├── image
-        │   │   │   └── header
+        │   │   │   ├── header
+        │   │   │   └── footer
         │   │   └── video
         │   └── sub
         │   │   ├── document
