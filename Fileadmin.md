@@ -1,10 +1,12 @@
     fileadmin
+    └── admin
+        └── templates
+            └── en
     └── user_upload
         └── en
         │   └── global
-        │   │   ├── document
         │   │   ├── image
-        │   │   └── video
+        │   │   └── icons
         │   └── home
         │   │   ├── document
         │   │   ├── image
