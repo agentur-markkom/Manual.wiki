@@ -23,3 +23,12 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
       * t2pagecustom
       * t2content
       * t2contentcustom
+
+* Stages:
+  * Prototype
+  * Development
+  * Production
+
+* Integration Less Css Preprocessor (t2page)
+  * Bootstrap Konfiguration über TS-Constants
+* Integration Dateibasierte BackendLayouts (t2pagecustom)
