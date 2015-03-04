@@ -31,4 +31,10 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
 
 * Integration Less Css Preprocessor (t2page)
   * Bootstrap Konfiguration über TS-Constants
+  * Basis Theme (t2page)
+    * Bootstrap Defaults
+    * MARKKOM Defaults (Klassen, Variablen, Mixins)
+  * Custom Theme (t2pagecustom)
+    * Overrides für die Default-Werte
+
 * Integration Dateibasierte BackendLayouts (t2pagecustom)
