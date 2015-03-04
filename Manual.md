@@ -29,7 +29,7 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
   * Development
   * Production
 
-* Css-, Js- Concatenation und Kompression abhängig von der aktuellen Stage
+* Css-, Js- Concatenation (abhängig von der aktuellen Stage) und gzip-Compression
 * Löwenheader ;)
 
 * Integration Less Css Preprocessor (t2page)
