@@ -68,3 +68,11 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
 
 * TS Configurationen
   * Css Styled Content Images (RWD Klassen, Lazyloading,...)
+
+* Vordefinierte Fluid-Content-Elemente
+  * Columns
+    * 50/50
+    * 33/33/33
+    * 25/25/25/25
+  * FAL-Image Modul (inkl. Focuspoint und Blend)
+  * Basic Carousel
