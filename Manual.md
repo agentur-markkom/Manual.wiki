@@ -29,6 +29,9 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
   * Development
   * Production
 
+* Css-, Js- Concatenation und Kompression abhängig von der aktuellen Stage
+* Löwenheader ;)
+
 * Integration Less Css Preprocessor (t2page)
 
 * Integration Basis-Libraries
@@ -51,3 +54,11 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
 
 * Integration Dateibasierte BackendLayouts (t2pagecustom)
   * Fluidtemplates (mit TYPO3 Core-Funktionalität)
+
+* Vordefinierte Navigationen
+  * Klassen und Einstiegspunkte über TS-Constants oder data=""
+    * Simple Navigation (EntryLevel)
+    * Special Navigation (pid)
+    * Subnavigation
+    * Navigation mit Dropdown
+    * Mobile Hamburger Navigation
