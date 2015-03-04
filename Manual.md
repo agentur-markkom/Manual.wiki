@@ -44,3 +44,4 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
     * Blend (Effekte wie Multiply...)
 
 * Integration Dateibasierte BackendLayouts (t2pagecustom)
+  * Fluidtemplates (mit TYPO3 Core-Funktionalität)
