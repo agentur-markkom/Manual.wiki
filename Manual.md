@@ -6,6 +6,8 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
 
 > Ziel ist eine Vereinheitlichung aller (zukünftigen) Projekte und eine damit einhergehende bessere Wartbarkeit der von MARKKOM umgesetzten Projekte insgesamt.
 
+## Already ready ;)
+
 * Installationsscripte Prototype (initialize, install)
   * .htaccess
   * robots.txt (inkl. Prüfung)
