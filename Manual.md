@@ -42,6 +42,10 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
     * Echo Lazyloading (optional)
     * Focuspoint
     * Blend (Effekte wie Multiply...)
+  * modernizr
+  * html5shiv
+  * respond
+  * wpfix
 
 * Integration Dateibasierte BackendLayouts (t2pagecustom)
   * Fluidtemplates (mit TYPO3 Core-Funktionalität)
