@@ -59,15 +59,15 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
   * Fluidtemplates (mit TYPO3 Core-Funktionalität)
 
 - [x] Vordefinierte lib. Elemente 
-  * Navigationen 
-    * Klassen und Einstiegspunkte über TS-Constants oder data=""
-      * Simple Navigation (EntryLevel)
-      * Special Navigation (pid)
-      * Subnavigation
-      * Navigation mit Dropdown
-      * Mobile Hamburger Navigation
-  * Dynamic Content
-  * Dynamic Content Slide (=-1)
+    - [x] Navigationen 
+        - [x] Klassen und Einstiegspunkte über TS-Constants oder data=""
+            - [x] Simple Navigation (EntryLevel)
+            - [x] Special Navigation (pid)
+            - [x] Subnavigation
+            - [x] Navigation mit Dropdown
+            - [x] Mobile Hamburger Navigation
+    - [x] Dynamic Content
+    - [x] Dynamic Content Slide (=-1)
 
 * TS Configurationen
   * Css Styled Content Images (RWD Klassen, Lazyloading,...)
