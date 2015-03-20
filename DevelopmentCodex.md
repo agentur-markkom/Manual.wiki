@@ -32,9 +32,8 @@ public function singYmcaLoudly() { ... }
 
 ### Variable Names
 
-Variable names are written in lowerCamelCase and should be
+Variable names are written in <code>lowerCamelCase</code> and should be self-explanatory not shortened beyond recognition, but rather longer if it makes their meaning clearer. Use <code>i</code>, <code>s</code>, <code>b</code> and <code>o</code> for faster recognition of the variable type. 
 
-self-explanatory not shortened beyond recognition, but rather longer if it makes their meaning clearer
 The following example shows two variables with the same meaning but different naming. You'll surely agree the longer versions are better (don't you ...?).
 
 ### Correct naming of variables
