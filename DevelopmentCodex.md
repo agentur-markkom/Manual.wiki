@@ -17,7 +17,7 @@ As a general note, english (or german?) words (or abbreviations if necessary) mu
 
 When using abbreviations or acronyms remember to make them lower-camel-cased as needed, no all-uppercase stuff.
 
-## Method / Function Names
+### Method / Function Names
 
 All method names are written in lowerCamelCase. In order to avoid problems with different filesystems, only the characters a-z, A-Z and 0-9 are allowed for method names – don't use special characters.
 
@@ -90,13 +90,13 @@ $vision = 'Inspiring' .
    'share';
 ```
 
-## if statements ====
+## if statements
 
   * There needs to be one space between the if keyword and the opening brace "(" of the test expression
   * After the closing brace ")" of the test expression follows one space before the curly brace "{"
   * else and elseif are on the same line as their corresponding curly braces
 
-#### if statements ===
+#### if statements
 
 ```php
 if ($something || $somethingElse) {
@@ -115,13 +115,13 @@ if (weHaveALotOfCriteria() === TRUE
 }
 ```
 
-## switch statments ====
+## switch statments
 
   * There needs to be one space between the if keyword and the opening brace "(" of the test expression
   * After the closing brace ")" of the test expression follows one space before the curly brace "{"
   * break is indented to the same level as case keywords
 
-### switch statements ===
+### switch statements
 
 ```php
 switch ($something) {
@@ -136,14 +136,14 @@ switch ($something) {
 }
 ```
 
-## Code in general ===
+## Code in general
 
 * Always use **<?php** as opening tags (**never only <?**)
 * Always use the closing tag **?>** at the end of a file, don't leave it out (this ain't no Zend Framework, dude)
 * Never use the shut-up operator @ to suppress error messages. It makes debugging harder, is dirty style and slow as hell
 * Prefer strict comparisons whenever possible, to avoid problems with truthy and falsy values that might behave different than what you expect. Here are some examples:
 
-## Examples of good and bad comparisons ===
+## Examples of good and bad comparisons
 
 ```php
 if ($bTemplate === true)    // GOOD
