@@ -36,7 +36,7 @@ Variable names are written in <code>lowerCamelCase</code> and should be self-exp
 
 The following example shows two variables with the same meaning but different naming. You'll surely agree the longer versions are better (don't you ...?).
 
-### Correct naming of variables
+#### Correct naming of variables
 
 ```php
 $sRegistry // string
@@ -47,16 +47,16 @@ $aArgumentsArray //array
 $oWhatever //object
 ```
 
-### Incorrect naming of variables
+#### Incorrect naming of variables
 
 ```php
 $sObjRgstry
 $argArr
 $cx
 ```
-## Filenames 
+### Filenames 
 
-All filenames are UpperCamelCase.
+All filenames are <code>UpperCamelCase</code>.
 
 ## Code Formatting 
 
