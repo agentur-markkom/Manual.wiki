@@ -5,7 +5,8 @@ Indentation is done with tabs (of 2 spaces) - and *not spaces*! The beginning of
 
 Here's a code snippet which shows the correct usage of tabs and spaces.
 
-
-    public function getSomeResult($x, $y) {  
-        return rand($x, $y);  
-    }
+```php
+public function getSomeResult($x, $y) {  
+    return rand($x, $y);  
+}
+```
