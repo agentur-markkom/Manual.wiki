@@ -15,11 +15,11 @@ public function getSomeResult($x, $y) {
 
 As a general note, english (or german?) words (or abbreviations if necessary) must be used for all class names, method names, comments, variables names, database table and field names.
 
-When using abbreviations or acronyms remember to make them lower-camel-cased as needed, no all-uppercase stuff.
+When using abbreviations or acronyms remember to make them <code>lower-camel-cased</code> as needed, no all-uppercase stuff.
 
 ### Method / Function Names
 
-All method names are written in lowerCamelCase. In order to avoid problems with different filesystems, only the characters <code>a-z</code>, <code>A-Z</code> and <code>0-9</code> are allowed for method names – don't use special characters.
+All method names are written in <code>lowerCamelCase</code>. In order to avoid problems with different filesystems, only the characters <code>a-z</code>, <code>A-Z</code> and <code>0-9</code> are allowed for method names – don't use special characters.
 
 Make method names descriptive, but keep them concise at the same time..
 
