@@ -1,17 +1,15 @@
 ## Projekt Struktur
 
-Betrachten wir zunächst die grundlegende Ordner-Struktur eines Projekts.
+Grundstruktur eines TYPO3-Projekts (siehe untenstehendes Code-Beispiel)
 
     /* generated with tree . */
-    /
+    domain.tld[.typo3-6-2.de]
     └── typo3_src
     │   └── typo3_src-6.2.x
     └── migrations
-    └── prototype
-    └── production
     └── development
-
-
+    └── production
+    └── prototype
         ├── typo3_src -> ../typo3_src/typo3_src-6.2.x
         ├── typo3 -> typo3_src/typo3
         ├── index.php -> typo3/index.php [*]
