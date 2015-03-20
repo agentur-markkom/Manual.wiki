@@ -13,6 +13,7 @@ Ausgehend von unserer DF-Umgebung:
 <code>[1a]</code> Initialisierung der Ordnerstruktur und Vorbereitung der Installation von TYPO3  
 
     # Bash
+    cd ~/webseiten/hosted/domain.tld[.typo3-6-2.de]
     sh prototype_initialize.sh
 
 Anschließend kann TYPO3 installiert werden. Vor Ausführung <code>[1b]</code> muss im TYPO3 Backend der sogenannter <code>_cli_lowlevel user</code> angelegt werden, der u.a. die scriptbasierte Installation von Extension über die Bash ermöglicht, die im zweiten Step genutzt wird. 
@@ -20,6 +21,7 @@ Anschließend kann TYPO3 installiert werden. Vor Ausführung <code>[1b]</code> m
 <code>[1b]</code> Installation der Basis-Extensions und Initialisierung der <code>AdditionalConfiguration.php</code>
 
     # Bash
+    cd ~/webseiten/hosted/domain.tld[.typo3-6-2.de]
     sh prototype_install.sh
 
 
