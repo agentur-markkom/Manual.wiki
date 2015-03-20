@@ -47,7 +47,7 @@
     - [x] wpfix
 
 - [x] Integration Dateibasierte BackendLayouts (t2pagecustom)
-  * Fluidtemplates (mit TYPO3 Core-Funktionalität)
+    - [x] Fluidtemplates (mit TYPO3 Core-Funktionalität)
 
 - [x] Vordefinierte lib. Elemente 
     - [x] Navigationen 
