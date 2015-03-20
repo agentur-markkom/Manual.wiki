@@ -8,8 +8,8 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
 
 ## Already ready ;)
 
-* Installationsscripte Prototype (initialize, install)
-  * .htaccess
+- [x] Installationsscripte Prototype (initialize, install)  
+- - [x] .htaccess
   * robots.txt (inkl. Prüfung)
   * index.php
   * AdditionalConfigurations.php (Leere DB-Verbindungen)
