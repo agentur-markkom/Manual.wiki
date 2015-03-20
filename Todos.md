@@ -75,9 +75,10 @@
     - [x] HTML Container
 
 - [ ] Dokumentation
-    - [ ] t2config
-    - [ ] t2config
-    - [ ] t2page
-    - [ ] t2pagecustom
-    - [ ] t2content
-    - [ ] t2contentcustom
+    - [ ] Extension
+        - [ ] t2config
+        - [ ] t2page
+        - [ ] t2pagecustom
+        - [ ] t2content
+        - [ ] t2contentcustom
+    - [ ] Development Codex
