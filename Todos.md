@@ -81,4 +81,4 @@
         - [ ] t2pagecustom
         - [ ] t2content
         - [ ] t2contentcustom
-    - [ ] Development Codex
+    - [x] Development Codex
