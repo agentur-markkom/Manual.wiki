@@ -16,7 +16,11 @@ Ausgehend von unserer DF-Umgebung:
     cd ~/webseiten/hosted/domain.tld[.typo3-6-2.de]
     sh prototype_initialize.sh
 
-Anschließend kann TYPO3 installiert werden. Vor Ausführung <code>[1b]</code> muss im TYPO3 Backend der sogenannter <code>_cli_lowlevel user</code> angelegt werden, der u.a. die scriptbasierte Installation von Extension über die Bash ermöglicht, die im zweiten Step genutzt wird. 
+Anschließend kann TYPO3 installiert werden.  
+
+Als Benutzername für den "Admin-Account" wird in Anlehnung an den Debian Superuser <code>sudo</code> vergeben. 
+
+Vor Ausführung <code>[1b]</code> muss im TYPO3 Backend der Backend-User <code>_cli_lowlevel</code> angelegt werden, der u.a. die scriptbasierte Installation von Extension über die Bash ermöglicht, die im zweiten Step genutzt wird. Als Passwort kann hier das TYPO3-Passwort verwendet werden.
 
 <code>[1b]</code> Installation der Basis-Extensions und Initialisierung der <code>AdditionalConfiguration.php</code>
 
