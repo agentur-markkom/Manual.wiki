@@ -57,6 +57,8 @@
             - [x] Subnavigation
             - [x] Navigation mit Dropdown
             - [x] Mobile Hamburger Navigation
+            - [x] page-basierte Anchor Navigation [***]
+    - [x] *** page-basierte One Site Page
     - [x] Dynamic Content
     - [x] Dynamic Content Slide (=-1)
 
