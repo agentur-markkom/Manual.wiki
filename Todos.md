@@ -70,3 +70,4 @@
         - [x] 25/25/25/25
     - [x] FAL-Image Modul (inkl. Focuspoint und Multiply ViewHelper)
     - [x] Basic Carousel
+    - [x] HTML Container
