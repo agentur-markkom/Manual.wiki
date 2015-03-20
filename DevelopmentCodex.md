@@ -19,7 +19,7 @@ When using abbreviations or acronyms remember to make them lower-camel-cased as 
 
 ### Method / Function Names
 
-All method names are written in lowerCamelCase. In order to avoid problems with different filesystems, only the characters a-z, A-Z and 0-9 are allowed for method names – don't use special characters.
+All method names are written in lowerCamelCase. In order to avoid problems with different filesystems, only the characters <code>a-z</code>, <code>A-Z</code> and <code>0-9</code> are allowed for method names – don't use special characters.
 
 Make method names descriptive, but keep them concise at the same time..
 
