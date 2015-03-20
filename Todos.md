@@ -82,4 +82,4 @@
         - [ ] t2content
         - [ ] t2contentcustom
     - [x] Development Codex
-    - [ ] Siehe auch Issues
+    - [ ] Siehe auch [Issues](https://github.com/agentur-markkom/Manual/issues)
