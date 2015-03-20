@@ -67,5 +67,5 @@
         - [x] 50/50
         - [x] 33/33/33
         - [x] 25/25/25/25
-    - [x] FAL-Image Modul (inkl. Focuspoint und Blend)
+    - [x] FAL-Image Modul (inkl. Focuspoint und Multiply ViewHelper)
     - [x] Basic Carousel
