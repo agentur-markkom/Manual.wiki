@@ -10,3 +10,5 @@
   * [Fileadmin](https://github.com/agentur-markkom/Manual/wiki/Fileadmin)
 
 * [Todos](https://github.com/agentur-markkom/Manual/wiki/Todos)
+
+* [Development Codex](https://github.com/agentur-markkom/Manual/wiki/DevelopmentCodex)
