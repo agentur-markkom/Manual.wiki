@@ -9,16 +9,16 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
 ## Already ready ;)
 
 - [x] Installationsscripte Prototype (initialize, install)  
-- - [x] .htaccess
-  * robots.txt (inkl. Prüfung)
-  * index.php
-  * AdditionalConfigurations.php (Leere DB-Verbindungen)
-  * Vorinstallierte Extensions:
-    * extern:
-      * meteseo
-      * vhs
-      * flux
-      * fluidcontent
+    - [x] .htaccess
+    - [x] robots.txt (inkl. Prüfung)
+    - [x] index.php
+    - [x] AdditionalConfigurations.php (Leere DB-Verbindungen)
+    - [x] Vorinstallierte Extensions:
+        - [x] extern:
+            - [x] meteseo
+            - [x] vhs
+            - [x] flux
+            - [x] fluidcontent
     * intern:
       * t2config
       * t2page
