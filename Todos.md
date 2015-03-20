@@ -76,6 +76,7 @@
 
 - [ ] Dokumentation
     - [ ] t2config
+    - [ ] t2config
     - [ ] t2page
     - [ ] t2pagecustom
     - [ ] t2content
