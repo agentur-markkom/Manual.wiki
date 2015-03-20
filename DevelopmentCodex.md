@@ -24,10 +24,10 @@ All method names are written in lowerCamelCase. In order to avoid problems with 
 Make method names descriptive, but keep them concise at the same time..
 
 ```php
-myMethod()
-someNiceMethodName()
-betterWriteLongMethodNamesThanNamesNobodyUnderstands()
-singYmcaLoudly()
+public function myMethod() { ... }
+public function someNiceMethodName()  { ... }
+public function betterWriteLongMethodNamesThanNamesNobodyUnderstands() { ... }
+public function singYmcaLoudly() { ... }
 ```
 
 ### Variable Names
@@ -37,7 +37,7 @@ Variable names are written in lowerCamelCase and should be
 self-explanatory not shortened beyond recognition, but rather longer if it makes their meaning clearer
 The following example shows two variables with the same meaning but different naming. You'll surely agree the longer versions are better (don't you ...?).
 
-### Correct naming of variables ===
+### Correct naming of variables
 
 ```php
 $sRegistry // string
