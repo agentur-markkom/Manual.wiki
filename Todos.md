@@ -86,7 +86,7 @@
         - [ ] powermail
         - [ ] formhandler
             - [ ] Double Opt-In
-            - [ ] VVPH als Vorlage (erweitern)
+                - [ ] VVPH als Vorlage (erweitern)
         - [x] metaseo
         - [ ] news
     - [ ] Siehe auch [Issues](https://github.com/agentur-markkom/Manual/issues)
