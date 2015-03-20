@@ -5,10 +5,11 @@
     - [x] AdditionalConfigurations.php (Leere DB-Verbindungen)
     - [x] Vorinstallierte Extensions:
         - [x] extern:
-            - [x] meteseo
             - [x] vhs
             - [x] flux
             - [x] fluidcontent
+            - [x] meteseo
+            - [x] t3adminer
         - [x] intern:
             - [x] t2config
             - [x] t2page
