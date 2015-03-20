@@ -19,45 +19,46 @@ Das `MARKKOM CMS Manual` dokumentiert die vordefinierte Struktur eines TYPO3 Pro
             - [x] vhs
             - [x] flux
             - [x] fluidcontent
-    * intern:
-      * t2config
-      * t2page
-      * t2pagecustom
-      * t2content
-      * t2contentcustom
+        - [x] intern:
+            - [x] t2config
+            - [x] t2page
+            - [x] t2pagecustom
+            - [x] t2content
+            - [x] t2contentcustom
 
-* Stages:
-  * Prototype
-  * Development
-  * Production
+- [x] Stages:
+    - [x] Prototype
+    - [x] Development
+    - [x] Production
 
-* Css-, Js-Concatenation (abhängig von der aktuellen Stage) und gzip-Compression
-* Löwenheader ;)
+- [x] Css-, Js-Concatenation (abhängig von der aktuellen Stage) und gzip-Compression
+- [x] Löwenheader ;)
 
-* Integration Less Css Preprocessor (t2page)
+- [x] Integration Less Css Preprocessor (t2page)
+- [x] ViewHelper
+    - [x] Multiply EffektMultiply Effekt
 
-* Integration Basis-Libraries
-  * Bootstrap (Css, Js)
-    * Bootstrap Konfiguration über TS-Constants
-    * Basis Theme (t2page)
-      * Bootstrap Defaults
-      * MARKKOM Defaults (Klassen, Variablen, Mixins)
-    * Custom Theme (t2pagecustom)
-      * Overrides für die Default-Werte
-  * jQuery
-    * Transit (optional)
-    * Echo Lazyloading (optional)
-    * Focuspoint
-    * Blend (Effekte wie Multiply...)
-  * modernizr
-  * html5shiv
-  * respond
-  * wpfix
+- [x] Integration Basis-Libraries
+    - [x] Bootstrap (Css, Js)
+    - [x] Bootstrap Konfiguration über TS-Constants
+    - [x] Basis Theme (t2page)
+          - [x] Bootstrap Defaults
+          - [x] MARKKOM Defaults (Klassen, Variablen, Mixins)
+    - [x] Custom Theme (t2pagecustom)
+          - [x] Overrides für die Default-Werte
+    - [x] jQuery
+        - [x] Transit (optional)
+        - [x] Echo Lazyloading (optional)
+        - [x] Focuspoint
+    - [x] modernizr
+    - [x] html5shiv
+    - [x] respond
+    - [x] wpfix
 
-* Integration Dateibasierte BackendLayouts (t2pagecustom)
+- [x] Integration Dateibasierte BackendLayouts (t2pagecustom)
   * Fluidtemplates (mit TYPO3 Core-Funktionalität)
 
-* Vordefinierte lib. Elemente 
+- [x] Vordefinierte lib. Elemente 
   * Navigationen 
     * Klassen und Einstiegspunkte über TS-Constants oder data=""
       * Simple Navigation (EntryLevel)
