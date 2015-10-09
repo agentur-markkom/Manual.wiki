@@ -54,5 +54,5 @@ teufels_thm_bs
 ### Theme Custom
 teufels_thm_custom  
 
-### Component Ovveride
-teufels_cpt_cnt_bs_*_ovr
+### Component Override
+teufels_cpt_cnt_[...]_ovr
