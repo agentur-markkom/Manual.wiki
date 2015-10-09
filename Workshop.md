@@ -72,16 +72,15 @@ teufels_cpt_[...]_ovr
     │       ├── Constants
     │       │   └── Development
     │       │   └── Production
-    │       ├── Setup
-    │       │   └── Development
-    │       │   └── Production
-
+    │       └── Setup
+    │           └── Development
+    │           └── Production
     └── Resources
         ├── Private
-        │   ├── Assets
-        │   │   └── Less
-        │   │   │   └── lowerCamelCase.less
+        │   └── Assets
+        │       └── Less
+        │           └── lowerCamelCase.less
         ├── Public
-        │   ├── Assets
-        │   │   └── Js
-        │   │   │   └── lowerCamelCase.js
+        │   └── Assets
+        │       └── Js
+        │           └── lowerCamelCase.js
