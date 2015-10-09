@@ -94,7 +94,7 @@ teufels_cpt_[...]_ovr
 1. Exemplarische Extension <code>teufels_thm_bs</code> umsetzen und validieren.
 2. Baustelle in oben definierte Extensions überführen.
 3. Installer (im besten Fall Composer basiert) richtet vollständiges System ein.
-4. Workshop Git und Vagrant
-5. Umsetzung Git Workflow und Einrichtung Vagrant
-6. Umsetzung spezieller extensions (Bewerbung, etc.)
+4. Workshop Git und Vagrant.
+5. Umsetzung Git Workflow und Einrichtung Vagrant.
+6. Umsetzung spezieller Extensions (Bewerbung, etc.) und Integration in Baukasten. 
 
