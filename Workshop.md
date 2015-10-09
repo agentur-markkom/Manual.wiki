@@ -38,3 +38,8 @@ teufels_cpt_cnt_bs_colone (tbd)
 teufels_cpt_cnt_bs_coltwo (tbd)  
 teufels_cpt_cnt_bs_colthree (tbd)  
 teufels_cpt_cnt_bs_colfour (tbd)  
+teufels_cpt_cnt_bs_carousel  
+teufels_cpt_cnt_bs_btn  
+teufels_cpt_cnt_bs_btngroup  
+teufels_cpt_cnt_bs_tab  
+teufels_cpt_cnt_bs_
