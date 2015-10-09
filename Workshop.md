@@ -77,6 +77,10 @@ teufels_cpt_[...]_ovr
     │           └── Production
     └── Resources
         ├── Private
+        │   └── Language
+        │   │   ├── translation_db.xlf
+        │   │   └── translation.xlf
+        │   │   └── de.translation.xlf
         │   └── Assets
         │       └── Less
         │           └── lowerCamelCase.less
