@@ -17,7 +17,11 @@ teufels_powermail_ovr
 teufels_formhandler_ovr  
 teufels_news_ovr    
 teufels_indexedsearch_ovr/solr_ovr  
-teufels_cssstyledcontent_ovr  
+teufels_cssstyledcontent_ovr 
+
+### Component general
+teufels_cpt_brand  
+teufels_cpt_dynamiccontent 
 
 ### Component Navigation
 teufels_cpt_nav_*  
