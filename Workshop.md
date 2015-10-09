@@ -4,22 +4,27 @@ TEUFELS
 # Namenskonvention für Extensions
 teufels_*
 
-## Beispiele
-teufels_config_*  
+### Config
+teufels_cfg_*
+teufels_cfg_page  
+teufels_cfg_user  
+teufels_cfg_typoscript 
 
-teufels_config_page  
-teufels_config_user  
-teufels_config_typoscript 
+### Override
+teufels_ovr_*
+teufels_ovr_metaseo  
+teufels_ovr_powermail  
+teufels_ovr_formhandler  
+teufels_ovr_news    
+teufels_ovr_indexedsearch
+teufels_ovr_cssstyledcontent  
 
-teufels_override_metaseo  
-teufels_override_powermail  
-teufels_override_formhandler  
-teufels_override_news    
-teufels_override_indexedsearch  
-
-teufels_component_navigation_simple  
-teufels_component_navigation_special  
-teufels_component_navigation_breadcrumb  
-teufels_component_navigation_mega  
-teufels_component_navigation_giga  
+### Component Navigation
+teufels_cpt_nav*
+teufels_cpt_nav_simple  
+teufels_cpt_nav_special  
+teufels_cpt_nav_breadcrumb  
+teufels_cpt_nav_mega  
+teufels_cpt_nav_giga  
+teufels_cpt_nav_mobile  
  
