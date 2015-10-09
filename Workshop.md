@@ -5,7 +5,8 @@ TEUFELS
 teufels_*
 
 ### Config
-teufels_cfg_*  
+teufels_cfg_*
+teufels_kueche  
 teufels_cfg_page  
 teufels_cfg_user  
 teufels_cfg_typoscript 
@@ -88,3 +89,12 @@ teufels_cpt_[...]_ovr
         │   └── Assets
         │       └── Js
         │           └── lowerCamelCase.js
+
+## Next Steps
+1. Exemplarische Extension <code>teufels_thm_bs</code> umsetzen und validieren.
+2. Baustelle in oben definierte Extensions überführen.
+3. Installer (im besten Fall Composer basiert) richtet vollständiges System ein.
+4. Workshop Git und Vagrant
+5. Umsetzung Git Workflow und Einrichtung Vagrant
+6. Umsetzung spezieller extensions (Bewerbung, etc.)
+
