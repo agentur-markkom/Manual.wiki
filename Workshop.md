@@ -55,4 +55,4 @@ teufels_thm_bs
 teufels_thm_custom  
 
 ### Component Override
-teufels_cpt_cnt_[...]_ovr
+teufels_cpt_[...]_ovr
