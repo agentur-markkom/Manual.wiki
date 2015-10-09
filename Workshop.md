@@ -54,5 +54,8 @@ teufels_thm_bs
 ### Theme Custom
 teufels_thm_custom  
 
+### Component Custom
+teufels_cpt_[...]_custom  
+
 ### Component Override
 teufels_cpt_[...]_ovr
