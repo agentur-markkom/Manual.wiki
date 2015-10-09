@@ -13,3 +13,5 @@
 
 * [Todos](https://github.com/agentur-markkom/Manual/wiki/Todos)
 * [Development Codex](https://github.com/agentur-markkom/Manual/wiki/DevelopmentCodex)
+
+* [Workshop](https://github.com/agentur-markkom/Manual/wiki/Workshop)
