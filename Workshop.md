@@ -79,4 +79,9 @@ teufels_cpt_[...]_ovr
     └── Resources
         ├── Private
         │   ├── Assets
-        │   │   └── less
+        │   │   └── Less
+        │   │   │   └── lowerCamelCase.less
+        ├── Public
+        │   ├── Assets
+        │   │   └── Js
+        │   │   │   └── lowerCamelCase.js
