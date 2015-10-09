@@ -20,11 +20,21 @@ teufels_ovr_indexedsearch
 teufels_ovr_cssstyledcontent  
 
 ### Component Navigation
-teufels_cpt_nav*  
+teufels_cpt_nav_*  
 teufels_cpt_nav_simple  
 teufels_cpt_nav_special  
 teufels_cpt_nav_breadcrumb  
 teufels_cpt_nav_mega  
 teufels_cpt_nav_giga  
 teufels_cpt_nav_mobile  
- 
+
+### Component Content
+teufels_cpt_cnt_gmap  
+teufels_cpt_cnt_mapbox  
+teufels_cpt_cnt_jqvmap  
+
+### Component Bootstrap
+teufels_cpt_cnt_bs_colone (tbd)  
+teufels_cpt_cnt_bs_coltwo (tbd)  
+teufels_cpt_cnt_bs_colthree (tbd)  
+teufels_cpt_cnt_bs_colfour (tbd)  
