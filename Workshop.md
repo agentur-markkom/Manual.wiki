@@ -16,7 +16,7 @@ teufels_ovr_metaseo
 teufels_ovr_powermail  
 teufels_ovr_formhandler  
 teufels_ovr_news    
-teufels_ovr_indexedsearch  
+teufels_ovr_indexedsearch/solr  
 teufels_ovr_cssstyledcontent  
 
 ### Component Navigation
@@ -27,11 +27,13 @@ teufels_cpt_nav_breadcrumb
 teufels_cpt_nav_mega  
 teufels_cpt_nav_giga  
 teufels_cpt_nav_mobile  
+teufels_cpt_nav_language  
 
 ### Component Content
 teufels_cpt_cnt_gmap  
 teufels_cpt_cnt_mapbox  
 teufels_cpt_cnt_jqvmap  
+teufels_cpt_cnt_imagelightbox
 
 ### Component Bootstrap (HTML und FLUX)
 teufels_cpt_cnt_bs_colone (tbd)  
@@ -42,6 +44,7 @@ teufels_cpt_cnt_bs_carousel
 teufels_cpt_cnt_bs_btn  
 teufels_cpt_cnt_bs_btngroup  
 teufels_cpt_cnt_bs_tab  
+teufels_cpt_cnt_bs_collapsible  
 teufels_cpt_cnt_bs_...
 
 ### Theme
