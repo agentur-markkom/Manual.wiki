@@ -65,16 +65,13 @@ teufels_cpt_[...]_custom
 teufels_cpt_[...]_ovr
 
 ## Extension Structure
-<code>
-├── Configuration
-│   └── TypoScript
-│       ├── setup.txt
-│       ├── constants.txt
-│       ├── Constants
-│       │   └── Development
-│       │   └── Production
-│       ├── Setup
-│       │   └── Development
-│       │   └── Production
-
-</code>
+    ├── Configuration
+    │   └── TypoScript
+    │       ├── setup.txt
+    │       ├── constants.txt
+    │       ├── Constants
+    │       │   └── Development
+    │       │   └── Production
+    │       ├── Setup
+    │       │   └── Development
+    │       │   └── Production
