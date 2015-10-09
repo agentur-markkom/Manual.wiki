@@ -57,11 +57,11 @@ Grundstruktur eines TYPO3-Projekts (siehe untenstehendes Code-Beispiel)
            │   ├── fluidcontent
            │   ├── fluidpages
            │   ├── flux
-           │   ├── t2config [1]
-           │   ├── t2page [2]
-           │   ├── t2pagecustom [2a]
-           │   ├── t2content [3]
-           │   ├── t2contentcustom [3a]
+#           │   ├── t2config [1]
+#           │   ├── t2page [2]
+#           │   ├── t2pagecustom [2a]
+#           │   ├── t2content [3]
+#           │   ├── t2contentcustom [3a]
            │   └── vhs
            ├── l10n
            ├── LocalConfiguration.php
