@@ -11,13 +11,13 @@ teufels_cfg_user
 teufels_cfg_typoscript 
 
 ### Override
-teufels_ovr_*  
-teufels_ovr_metaseo  
-teufels_ovr_powermail  
-teufels_ovr_formhandler  
-teufels_ovr_news    
-teufels_ovr_indexedsearch/solr  
-teufels_ovr_cssstyledcontent  
+teufels_*_ovr  
+teufels_metaseo_ovr  
+teufels_powermail_ovr  
+teufels_formhandler_ovr  
+teufels_news_ovr    
+teufels_indexedsearch_ovr/solr_ovr  
+teufels_cssstyledcontent_ovr  
 
 ### Component Navigation
 teufels_cpt_nav_*  
@@ -34,6 +34,7 @@ teufels_cpt_cnt_gmap
 teufels_cpt_cnt_mapbox  
 teufels_cpt_cnt_jqvmap  
 teufels_cpt_cnt_imagelightbox
+teufels_cpt_cnt_html5video
 
 ### Component Bootstrap (HTML und FLUX)
 teufels_cpt_cnt_bs_colone (tbd)  
@@ -52,3 +53,6 @@ teufels_thm_bs
 
 ### Theme Custom
 teufels_thm_custom  
+
+### Component Ovveride
+teufels_cpt_cnt_bs_*_ovr
