@@ -44,7 +44,8 @@ teufels_cpt_cnt_bs_btngroup
 teufels_cpt_cnt_bs_tab  
 teufels_cpt_cnt_bs_...
 
-### Style
-teufels_stl_bs  
+### Theme
+teufels_thm_bs  
 
-teufels_stl_custom  
+### Theme Custom
+teufels_thm_custom  
