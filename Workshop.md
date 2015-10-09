@@ -75,3 +75,8 @@ teufels_cpt_[...]_ovr
     │       ├── Setup
     │       │   └── Development
     │       │   └── Production
+
+    └── Resources
+        ├── Private
+        │   ├── Assets
+        │   │   └── less
