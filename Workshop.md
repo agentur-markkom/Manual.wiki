@@ -5,7 +5,7 @@ TEUFELS
 teufels_*
 
 ### Config
-teufels_cfg_*
+teufels_cfg_*  
 teufels_kueche  
 teufels_cfg_page  
 teufels_cfg_user  
