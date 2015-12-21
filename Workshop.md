@@ -26,7 +26,7 @@ teufels_cssstyledcontent_ovr
 
 ### Component Navigation
 teufels_cpt_nav_*  
-teufels_cpt_nav_simple  
+→ teufels_cpt_nav_simple  
 teufels_cpt_nav_special  
 teufels_cpt_nav_breadcrumb  
 teufels_cpt_nav_mega  
@@ -60,7 +60,7 @@ teufels_thm_bs_toolkit
 → teufels_thm_backendlayout  
 teufels_thm_modernizr  
 teufels_thm_ie8  
-→ teufels_thm_jq  
+✓ teufels_thm_jq  
 teufels_thm_jq_anima  
 teufels_thm_jq_echo  
 teufels_thm_jq_pace  
@@ -111,4 +111,3 @@ teufels_cpt_[...]_ovr
 1. Workshop Git und Vagrant.
 2. Umsetzung Git Workflow und Einrichtung Vagrant. <code>ET 30.11.15</code>
 3. Umsetzung spezieller Extensions (Bewerbung, etc.) und Integration in Baukasten. 
-
