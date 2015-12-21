@@ -6,9 +6,9 @@ teufels_*
 
 ### Config
 teufels_cfg_*  
-teufels_kueche  
-teufels_cfg_page  
-teufels_cfg_user  
+→ teufels_kueche  
+→ teufels_cfg_page  
+→ teufels_cfg_user  
 teufels_cfg_typoscript 
 
 ### Override
@@ -21,8 +21,8 @@ teufels_indexedsearch_ovr/solr_ovr
 teufels_cssstyledcontent_ovr 
 
 ### Component general
-teufels_cpt_brand  
-teufels_cpt_dynamiccontent 
+✓ teufels_cpt_brand  
+✓ teufels_cpt_dynamiccontent 
 
 ### Component Navigation
 teufels_cpt_nav_*  
@@ -54,10 +54,13 @@ teufels_cpt_cnt_bs_collapsible
 teufels_cpt_cnt_bs_...
 
 ### Theme
-teufels_thm_bs  
+✓ teufels_thm_bs  
+✓ teufels_thm_less
+→ teufels_thm_backendlayout
+→ teufels_thm_jquery
 
 ### Theme Custom
-teufels_thm_custom  
+✓ teufels_thm_custom  
 
 ### Component Custom
 teufels_cpt_[...]_custom  
