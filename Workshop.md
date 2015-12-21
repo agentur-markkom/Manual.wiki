@@ -9,7 +9,7 @@ teufels_cfg_*
 → teufels_kueche  
 ✓ teufels_cfg_page  
 ✓ teufels_cfg_user  
-teufels_cfg_typoscript 
+✓ teufels_cfg_typoscript 
 
 ### Override
 teufels_*_ovr  
