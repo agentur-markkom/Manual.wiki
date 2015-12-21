@@ -55,18 +55,18 @@ teufels_cpt_cnt_bs_...
 
 ### Theme
 ✓ teufels_thm_bs  
-teufels_thm_bs_toolkit
-✓ teufels_thm_less
-→ teufels_thm_backendlayout
-teufels_thm_modernizr
-teufels_thm_ie8
-→ teufels_thm_jq
-teufels_thm_jq_anima
-teufels_thm_jq_echo
-teufels_thm_jq_pace
-teufels_thm_jq_hammer
-teufels_thm_jq_focuspoint
-teufels_thm_jq_transit
+teufels_thm_bs_toolkit  
+✓ teufels_thm_less  
+→ teufels_thm_backendlayout  
+teufels_thm_modernizr  
+teufels_thm_ie8  
+→ teufels_thm_jq  
+teufels_thm_jq_anima  
+teufels_thm_jq_echo  
+teufels_thm_jq_pace  
+teufels_thm_jq_hammer  
+teufels_thm_jq_focuspoint  
+teufels_thm_jq_transit  
 
 ### Theme Custom
 ✓ teufels_thm_custom  
