@@ -28,6 +28,7 @@ teufels_cssstyledcontent_ovr
 teufels_cpt_nav_*  
 ✓ teufels_cpt_nav_simple  
 ✓ teufels_cpt_nav_simple_dd    
+✓ teufels_cpt_nav_sub      
 ✓ teufels_cpt_nav_special  
 ✓ teufels_cpt_nav_anchor  
 ✓ teufels_cpt_nav_breadcrumb   
