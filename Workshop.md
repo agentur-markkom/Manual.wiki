@@ -43,13 +43,16 @@ teufels_cpt_cnt_mapbox
 teufels_cpt_cnt_jqvmap  
 teufels_cpt_cnt_imagelightbox  
 teufels_cpt_cnt_html5video
+teufels_cpt_cnt_falimg
+
 
 ### Component Bootstrap (HTML und FLUX)
 teufels_cpt_cnt_bs_colone (tbd)  
 teufels_cpt_cnt_bs_coltwo (tbd)  
 teufels_cpt_cnt_bs_colthree (tbd)  
 teufels_cpt_cnt_bs_colfour (tbd)  
-✓ teufels_cpt_cnt_bs_carousel  
+✓ teufels_cpt_cnt_bs_carousel
+teufels_cpt_cnt_bs_carousel_falimg 
 ✓ teufels_cpt_cnt_bs_btn  
 teufels_cpt_cnt_bs_btngroup  
 teufels_cpt_cnt_bs_tab  
