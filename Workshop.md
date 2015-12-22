@@ -48,7 +48,7 @@ teufels_cpt_cnt_bs_colthree (tbd)
 teufels_cpt_cnt_bs_colfour (tbd)  
 teufels_cpt_cnt_bs_carousel  
 teufels_cpt_cnt_bs_btn  
-teufels_cpt_cnt_bs_btngroup  
+✓ teufels_cpt_cnt_bs_btngroup  
 teufels_cpt_cnt_bs_tab  
 teufels_cpt_cnt_bs_collapsible  
 teufels_cpt_cnt_bs_...
