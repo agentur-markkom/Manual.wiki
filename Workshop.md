@@ -51,7 +51,7 @@ teufels_cpt_cnt_bs_colone (tbd)
 teufels_cpt_cnt_bs_coltwo (tbd)  
 teufels_cpt_cnt_bs_colthree (tbd)  
 teufels_cpt_cnt_bs_colfour (tbd)  
-✓ teufels_cpt_cnt_bs_carousel
+✓ teufels_cpt_cnt_bs_carousel  
 → teufels_cpt_cnt_bs_falimg  
 → teufels_vh   
 ✓ teufels_cpt_cnt_bs_btn  
