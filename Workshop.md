@@ -1,3 +1,7 @@
+#Legend
+→ Work in progress
+✓ Ready to use (Testing steht aus)
+
 # Namespace in PHP
 TEUFELS
 
