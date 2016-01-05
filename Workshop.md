@@ -73,7 +73,7 @@ teufels_thm_modernizr
 → (order: last in header) teufels_thm_ie_dinosaurs   
 ✓ teufels_thm_jq  
 teufels_thm_jq_anima  
-teufels_thm_jq_echo  
+→ teufels_thm_jq_echo  
 ✓ teufels_thm_jq_pace  
 ✓ teufels_thm_jq_hammer  
 → (check: helper) teufels_thm_jq_focuspoint  
