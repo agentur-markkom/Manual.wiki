@@ -15,3 +15,4 @@
 * [Development Codex](https://github.com/agentur-markkom/Manual/wiki/DevelopmentCodex)
 
 * [Workshop](https://github.com/agentur-markkom/Manual/wiki/Workshop)
+* [Gzip Filewatcher](https://github.com/agentur-markkom/Manual/wiki/Gzip-Filewatcher-Options)
