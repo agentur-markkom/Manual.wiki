@@ -16,7 +16,7 @@ teufels_cfg_*
 ✓ teufels_cfg_typoscript 
 
 ### Override
-teufels_*_ovr  
+teufels_\*_ovr  
 teufels_metaseo_ovr  
 teufels_powermail_ovr  
 teufels_formhandler_ovr  
