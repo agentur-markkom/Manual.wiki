@@ -22,7 +22,8 @@ teufels_powermail_ovr
 teufels_formhandler_ovr  
 teufels_news_ovr    
 teufels_indexedsearch_ovr/solr_ovr  
-teufels_cssstyledcontent_ovr 
+teufels_cssstyledcontent_ovr  
+**teufels_fluidstyledcontent_ovr**
 
 ### Component general
 ✓ teufels_cpt_brand  
@@ -78,6 +79,7 @@ teufels_thm_jq_anima
 ✓ teufels_thm_jq_hammer  
 → (check: helper) teufels_thm_jq_focuspoint  
 teufels_thm_jq_transit  
+**teufels_thm_webfontloader**  
 
 ### Theme Custom
 ✓ teufels_thm_custom  
