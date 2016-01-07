@@ -71,7 +71,7 @@ teufels_thm_bs_toolkit
 ✓ teufels_thm_less  
 → teufels_thm_backendlayout  
 teufels_thm_modernizr  
-→ (order: last in header) teufels_thm_ie_dinosaurs   
+✓ teufels_thm_ie_dinosaurs   
 ✓ teufels_thm_jq  
 teufels_thm_jq_anima  
 → teufels_thm_jq_echo  
