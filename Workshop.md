@@ -75,14 +75,14 @@ teufels_thm_modernizr
 ✓ teufels_thm_jq  
 teufels_thm_jq_anima  
 → teufels_thm_jq_echo  
-✓ teufels_thm_pace  
 ✓ teufels_thm_jq_hammer  
 → teufels_thm_jq_focuspoint  
 teufels_thm_jq_transit  
+→ teufels_thm_pace  
 **teufels_thm_webfontloader**  
 
 ### Theme Custom
-✓ teufels_thm_custom (404-Integration)  
+→ teufels_thm_custom (404-Integration)  
 
 ### Component Custom
 teufels_cpt_[...]_custom  
