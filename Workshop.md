@@ -77,7 +77,7 @@ teufels_thm_modernizr
 → teufels_thm_jq_echo  
 ✓ teufels_thm_jq_hammer  
 ✓ teufels_thm_jq_focuspoint  
-teufels_thm_jq_transit  
+✓ teufels_thm_jq_transit  
 ✓ teufels_thm_pace  
 **teufels_thm_webfontloader**  
 
