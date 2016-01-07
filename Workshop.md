@@ -16,14 +16,14 @@ teufels_cfg_*
 ✓ teufels_cfg_typoscript 
 
 ### Override
-teufels_\*_ovr  
-teufels_metaseo_ovr  
-teufels_powermail_ovr  
-teufels_formhandler_ovr  
-teufels_news_ovr    
-teufels_indexedsearch_ovr/solr_ovr  
-teufels_cssstyledcontent_ovr  
-**teufels_fluidstyledcontent_ovr**
+teufels_ovr_\*  
+teufels_ovr_metaseo  
+teufels_ovr_powermail  
+teufels_ovr_formhandler  
+teufels_ovr_news    
+teufels_ovr_indexedsearch/solr  
+teufels_ovr_cssstyledcontent  
+**teufels_ovr_fluidstyledcontent**
 
 ### Component general
 ✓ teufels_cpt_brand  
