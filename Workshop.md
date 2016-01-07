@@ -48,7 +48,7 @@ teufels_cpt_cnt_mapbox
 teufels_cpt_cnt_jqvmap  
 teufels_cpt_cnt_imagelightbox  
 teufels_cpt_cnt_html5video  
-teufels_cpt_cnt_falimg  
+(check path to focuspoint helper) teufels_cpt_cnt_falimg  
 
 
 ### Component Bootstrap (HTML und FLUX)
