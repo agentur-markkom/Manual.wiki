@@ -78,7 +78,7 @@ teufels_thm_jq_anima
 ✓ teufels_thm_jq_hammer  
 ✓ teufels_thm_jq_focuspoint  
 teufels_thm_jq_transit  
-→ teufels_thm_pace  
+✓ teufels_thm_pace  
 **teufels_thm_webfontloader**  
 
 ### Theme Custom
