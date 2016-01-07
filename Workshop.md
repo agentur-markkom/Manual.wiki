@@ -67,7 +67,7 @@ teufels_cpt_cnt_bs_...
 
 ### Theme
 ✓ teufels_thm_bs  
-→teufels_thm_bs_toolkit  
+✓ teufels_thm_bs_toolkit  
 ✓ teufels_thm_less  
 → teufels_thm_backendlayout  
 teufels_thm_modernizr  
