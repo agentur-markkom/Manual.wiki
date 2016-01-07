@@ -57,7 +57,7 @@ teufels_cpt_cnt_bs_coltwo (tbd)
 teufels_cpt_cnt_bs_colthree (tbd)  
 teufels_cpt_cnt_bs_colfour (tbd)  
 ✓ teufels_cpt_cnt_bs_carousel  
-→ teufels_cpt_cnt_bs_falimg  (FAL CORE Bug!)
+→ (check path to focuspoint helper) teufels_cpt_cnt_bs_falimg  (FAL CORE Bug!)  
 → teufels_vh   
 ✓ teufels_cpt_cnt_bs_btn  
 teufels_cpt_cnt_bs_btngroup  
@@ -75,14 +75,14 @@ teufels_thm_modernizr
 ✓ teufels_thm_jq  
 teufels_thm_jq_anima  
 → teufels_thm_jq_echo  
-✓ teufels_thm_jq_pace  
+✓ teufels_thm_pace  
 ✓ teufels_thm_jq_hammer  
-→ (check: helper) teufels_thm_jq_focuspoint  
+→ teufels_thm_jq_focuspoint  
 teufels_thm_jq_transit  
 **teufels_thm_webfontloader**  
 
 ### Theme Custom
-✓ teufels_thm_custom  
+✓ teufels_thm_custom (404-Integration)  
 
 ### Component Custom
 teufels_cpt_[...]_custom  
