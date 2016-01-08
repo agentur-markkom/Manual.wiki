@@ -48,7 +48,7 @@ teufels_cpt_cnt_mapbox
 teufels_cpt_cnt_jqvmap  
 teufels_cpt_cnt_imagelightbox  
 teufels_cpt_cnt_html5video  
-gk > teufels_cpt_cnt_falimg (check path to focuspoint helper)   
+✓ teufels_cpt_cnt_falimg    
 
 
 ### Component Bootstrap (HTML und FLUX)
@@ -57,8 +57,8 @@ ah > teufels_cpt_cnt_bs_coltwo (tbd)
 teufels_cpt_cnt_bs_colthree (tbd)  
 teufels_cpt_cnt_bs_colfour (tbd)  
 ✓ teufels_cpt_cnt_bs_carousel  
-gk > teufels_cpt_cnt_bs_falimg  (FAL CORE Bug!) (check path to focuspoint helper)   
-→ teufels_vh   
+✓teufels_cpt_cnt_bs_falimg   
+✓ teufels_vh   
 ✓ teufels_cpt_cnt_bs_btn  
 teufels_cpt_cnt_bs_btngroup  
 teufels_cpt_cnt_bs_tab  
