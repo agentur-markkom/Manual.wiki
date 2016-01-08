@@ -71,10 +71,11 @@ teufels_cpt_cnt_bs_...
 ✓ teufels_thm_less  
 → teufels_thm_backendlayout  
 ✓ teufels_thm_modernizr  
+✓ teufels_thm_blazy  
 ✓ teufels_thm_ie_dinosaurs   
 ✓ teufels_thm_jq  
 ✓ teufels_thm_jq_anima  
-→ teufels_thm_jq_echo  
+✓ teufels_thm_jq_echo  
 ✓ teufels_thm_jq_hammer  
 ✓ teufels_thm_jq_focuspoint  
 ✓ teufels_thm_jq_transit  
