@@ -24,7 +24,7 @@ teufels_ovr_formhandler
 teufels_ovr_news    
 teufels_ovr_indexedsearch/solr  
 teufels_ovr_cssstyledcontent  
-✓ **teufels_ovr_fluidstyledcontent**
+✓ teufels_ovr_fluidstyledcontent
 
 ### Component general
 ✓ teufels_cpt_brand  
