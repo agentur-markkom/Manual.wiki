@@ -18,7 +18,7 @@ teufels_cfg_*
 ### Override
 teufels_ovr_\*  
 ✓ teufels_ovr_metaseo  
-hd > teufels_ovr_sourceopt  
+✓ teufels_ovr_sourceopt  
 teufels_ovr_powermail  
 teufels_ovr_formhandler  
 teufels_ovr_news    
