@@ -17,7 +17,7 @@ teufels_cfg_*
 
 ### Override
 teufels_ovr_\*  
-teufels_ovr_metaseo  
+hd > teufels_ovr_metaseo  
 teufels_ovr_powermail  
 teufels_ovr_formhandler  
 teufels_ovr_news    
@@ -48,16 +48,16 @@ teufels_cpt_cnt_mapbox
 teufels_cpt_cnt_jqvmap  
 teufels_cpt_cnt_imagelightbox  
 teufels_cpt_cnt_html5video  
-teufels_cpt_cnt_falimg (check path to focuspoint helper)   
+gk > teufels_cpt_cnt_falimg (check path to focuspoint helper)   
 
 
 ### Component Bootstrap (HTML und FLUX)
 teufels_cpt_cnt_bs_colone (tbd)  
-teufels_cpt_cnt_bs_coltwo (tbd)  
+ah > teufels_cpt_cnt_bs_coltwo (tbd)  
 teufels_cpt_cnt_bs_colthree (tbd)  
 teufels_cpt_cnt_bs_colfour (tbd)  
 ✓ teufels_cpt_cnt_bs_carousel  
-→ teufels_cpt_cnt_bs_falimg  (FAL CORE Bug!) (check path to focuspoint helper)   
+gk > teufels_cpt_cnt_bs_falimg  (FAL CORE Bug!) (check path to focuspoint helper)   
 → teufels_vh   
 ✓ teufels_cpt_cnt_bs_btn  
 teufels_cpt_cnt_bs_btngroup  
@@ -79,7 +79,7 @@ teufels_cpt_cnt_bs_...
 ✓ teufels_thm_jq_focuspoint  
 ✓ teufels_thm_jq_transit  
 ✓ teufels_thm_pace  
-**teufels_thm_webfontloader**  
+gk > **teufels_thm_webfontloader**  
 
 ### Theme Custom
 teufels_thm_custom (404-Integration)  
