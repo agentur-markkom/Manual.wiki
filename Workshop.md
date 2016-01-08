@@ -81,7 +81,7 @@ teufels_cpt_cnt_bs_...
 ✓ teufels_thm_jq_focuspoint  
 ✓ teufels_thm_jq_transit  
 ✓ teufels_thm_pace (check inline js)  
-gk > **teufels_thm_webfontloader**  
+✓ teufels_thm_webfontloader   
 
 ### Theme Custom
 teufels_thm_custom (404-Integration)  
