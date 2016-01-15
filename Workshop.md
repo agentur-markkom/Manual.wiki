@@ -44,26 +44,26 @@ teufels_cpt_nav_giga
 teufels_cpt_nav_language  
 
 ### Component Content
-teufels_cpt_cnt_gmap  
+**teufels_cpt_cnt_map**  
 teufels_cpt_cnt_mapbox  
 teufels_cpt_cnt_jqvmap  
-teufels_cpt_cnt_imagelightbox  
+**teufels_cpt_cnt_imagelightbox**  
 teufels_cpt_cnt_html5video  
 ✓ teufels_cpt_cnt_falimg    
 
 
 ### Component Bootstrap (HTML und FLUX)
-teufels_cpt_cnt_bs_colone (tbd)  
-ah > teufels_cpt_cnt_bs_coltwo (tbd)  
-teufels_cpt_cnt_bs_colthree (tbd)  
-teufels_cpt_cnt_bs_colfour (tbd)  
+**teufels_cpt_cnt_bs_colone** (tbd)  
+ah > **teufels_cpt_cnt_bs_coltwo** (tbd)  
+**teufels_cpt_cnt_bs_colthree** (tbd)  
+**teufels_cpt_cnt_bs_colfour** (tbd)  
 ✓ teufels_cpt_cnt_bs_carousel  
 ✓ teufels_cpt_cnt_bs_falimg   
 ✓ teufels_vh   
 ✓ teufels_cpt_cnt_bs_btn  
-teufels_cpt_cnt_bs_btngroup  
-teufels_cpt_cnt_bs_tab  
-teufels_cpt_cnt_bs_collapsible  
+**teufels_cpt_cnt_bs_btngroup**  
+**teufels_cpt_cnt_bs_tab**  
+**teufels_cpt_cnt_bs_collapsible**  
 teufels_cpt_cnt_bs_...
 
 ### Theme
@@ -84,7 +84,7 @@ teufels_cpt_cnt_bs_...
 ✓ teufels_thm_webfontloader   
 
 ### Theme Custom
-teufels_thm_custom (404-Integration)  
+**teufels_thm_custom** (404-Integration)  
 
 ### Component Custom
 teufels_cpt_[...]_custom  
