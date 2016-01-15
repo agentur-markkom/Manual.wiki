@@ -84,7 +84,9 @@ teufels_cpt_cnt_bs_...
 ✓ teufels_thm_webfontloader   
 
 ### Theme Custom
-**teufels_thm_custom** (404-Integration)  
+→ **teufels_thm_custom** (Showcase Inhalte)  
+**teufels_thm_error**  (404/403/500-Integration)     
+**teufels_thm_ie8**    
 
 ### Component Custom
 teufels_cpt_[...]_custom  
