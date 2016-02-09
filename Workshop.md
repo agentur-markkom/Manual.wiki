@@ -61,8 +61,8 @@ ah > **teufels_cpt_cnt_bs_coltwo** (tbd)
 ✓ teufels_cpt_cnt_bs_falimg   
 ✓ teufels_vh   
 ✓ teufels_cpt_cnt_bs_btn  
-**teufels_cpt_cnt_bs_btngroup**  
-**teufels_cpt_cnt_bs_tab**  
+✓ **teufels_cpt_cnt_bs_btngroup**  
+✓ **teufels_cpt_cnt_bs_tab**  
 ✓ teufels_cpt_cnt_bs_collapsible  
 teufels_cpt_cnt_bs_...
 
@@ -74,7 +74,7 @@ teufels_cpt_cnt_bs_...
 ✓ teufels_thm_modernizr  
 ✓ teufels_thm_blazy  
 ✓ teufels_thm_ie_dinosaurs   
-✓ teufels_thm_jq **Performance: Alle jq Libs konkatenieren/komprimieren/async laden**  
+✓ teufels_thm_jq ** ✓ Performance: Alle (jq) Libs konkatenieren/komprimieren/async laden**  
 ✓ teufels_thm_jq_anima  
 ✓ teufels_thm_jq_echo  
 ✓ teufels_thm_jq_hammer  
