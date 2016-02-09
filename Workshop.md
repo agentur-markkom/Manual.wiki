@@ -74,7 +74,7 @@ teufels_cpt_cnt_bs_...
 ✓ teufels_thm_modernizr  
 ✓ teufels_thm_blazy  
 ✓ teufels_thm_ie_dinosaurs   
-✓ teufels_thm_jq ** ✓ Performance: Alle (jq) Libs konkatenieren/komprimieren/async laden**  
+✓ teufels_thm_jq **✓ Performance: Alle (jq) Libs konkatenieren/komprimieren/async laden**  
 ✓ teufels_thm_jq_anima  
 ✓ teufels_thm_jq_echo  
 ✓ teufels_thm_jq_hammer  
