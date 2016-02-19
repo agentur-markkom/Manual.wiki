@@ -63,7 +63,8 @@ ah > **teufels_cpt_cnt_bs_coltwo** (tbd)
 ✓ teufels_cpt_cnt_bs_btn  
 ✓ **teufels_cpt_cnt_bs_btngroup**  
 ✓ **teufels_cpt_cnt_bs_tab**  
-✓ teufels_cpt_cnt_bs_collapsible  
+✓ teufels_cpt_cnt_bs_collapsible
+→ teufels_cpt_cnt_bs_panels  
 teufels_cpt_cnt_bs_...
 
 ### Theme
