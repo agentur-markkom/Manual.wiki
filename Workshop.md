@@ -86,7 +86,7 @@ teufels_cpt_cnt_bs_...
 
 ### Theme Custom
 → **teufels_thm_custom** (Showcase Inhalte)  
-**teufels_thm_error**  (404/403/500-Integration)     
+✓ **teufels_thm_error**  (404/503-Integration)     
 **teufels_thm_ie8**    
 
 ### Component Custom
