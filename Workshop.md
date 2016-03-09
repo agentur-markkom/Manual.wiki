@@ -53,7 +53,7 @@ teufels_cpt_cnt_html5video
 
 
 ### Component Bootstrap (HTML und FLUX)
-→ **teufels_cpt_cnt_bs_colone** (tbd)  
+✓ **teufels_cpt_cnt_bs_colone** (tbd)  
 ah > **teufels_cpt_cnt_bs_coltwo** (tbd)  
 → **teufels_cpt_cnt_bs_colthree** (tbd)  
 → **teufels_cpt_cnt_bs_colfour** (tbd)  
